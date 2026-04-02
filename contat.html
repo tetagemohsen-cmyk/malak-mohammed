@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { 
+            background: #000; 
+            background: radial-gradient(circle at center, #1a002e, #000 80%);
+            color: #fff; 
+            font-family: 'Poppins', sans-serif; 
+            min-height: 100vh;
+        }
+
+        /* --- Navbar (No Changes) --- */
+        .navbar { background: rgba(0,0,0,0.9); border-bottom: 1px solid #bc13fe; }
+        .navbar-brand { font-weight: 800; color: #bc13fe !important; }
+        .nav-link { color: #fff !important; margin: 0 10px; transition: 0.3s; }
+        .nav-link:hover { color: #bc13fe !important; }
+
+        /* --- Improved Contact Box --- */
+        .contact-section {
+            padding-top: 80px;
+            padding-bottom: 50px;
+        }
+
+        .contact-box { 
+            background: rgba(17, 17, 17, 0.8); 
+            padding: 50px; 
+            border-radius: 40px; 
+            border: 1px solid rgba(188, 19, 254, 0.3); 
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            transition: 0.4s;
+        }
+
+        .contact-box:hover {
+            border-color: #bc13fe;
+            box-shadow: 0 0 25px rgba(188, 19, 254, 0.2);
+        }
+
+        .contact-box h3 {
+            font-weight: 800;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #fff, #bc13fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* --- Modern Form Controls --- */
+        .form-group-custom {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .form-control { 
+            background: rgba(255, 255, 255, 0.05); 
+            border: 1px solid #333; 
+            color: #fff; 
+            border-radius: 18px; 
+            padding: 15px 20px;
+            transition: 0.3s ease;
+        }
+
+        .form-control:focus { 
+            background: rgba(255, 255, 255, 0.08); 
+            border-color: #bc13fe; 
+            color: #fff; 
+            box-shadow: 0 0 10px rgba(188, 19, 254, 0.3); 
+            outline: none;
+        }
+
+        /* تحسين شكل النصوص داخل الحقول */
+        .form-control::placeholder {
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* --- Premium Submit Button --- */
+        .btn-submit { 
+            background: linear-gradient(45deg, #bc13fe, #7a09aa); 
+            color: #fff; 
+            width: 100%; 
+            border: none; 
+            padding: 15px; 
+            font-weight: 700; 
+            font-size: 1.1rem;
+            border-radius: 18px; 
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            margin-top: 10px;
+        }
+
+        .btn-submit:hover { 
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(188, 19, 254, 0.4);
+            filter: brightness(1.2);
+            color: #fff;
+        }
+
+        /* --- Status Message Style --- */
+        #status {
+            font-weight: 500;
+            padding: 10px;
+            border-radius: 10px;
+            display: none; /* مخفي في البداية */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar (Exactly as requested) -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">MY PORTFOLIO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container contact-section">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8">
+                <div class="contact-box">
+                    <h3 class="text-center mb-4">Let's Connect</h3>
+                    <p class="text-center text-secondary small mb-5">Have a question or want to work together? Send me a message!</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group-custom">
+                            <input type="text" id="cName" class="form-control" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group-custom">
+                            <input type="email" id="cEmail" class="form-control" placeholder="Your Email Address" required>
+                        </div>
+                        <div class="form-group-custom">
+                            <textarea id="cMsg" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">
+                            <i class="fa-solid fa-paper-plane me-2"></i> Send Message
+                        </button>
+                    </form>
+                    
+                    <div id="status" class="mt-4 text-center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript with better visual feedback -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const n = document.getElementById('cName').value;
+            const statusDiv = document.getElementById('status');
+            
+            // إظهار رسالة النجاح بشكل أنيق
+            statusDiv.style.display = "block";
+            statusDiv.innerHTML = `<i class="fa-solid fa-circle-check me-2"></i> Thank you <b>${n}</b>, your message has been sent successfully!`;
+            statusDiv.style.color = "#bc13fe";
+            
+            // مسح الفورم
+            this.reset();
+            
+            // إخفاء الرسالة بعد 5 ثواني
+            setTimeout(() => {
+                statusDiv.style.display = "none";
+            }, 5000);
+        });
+    </script>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

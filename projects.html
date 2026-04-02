@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #000; color: #fff; font-family: 'Poppins', sans-serif; }
+        .navbar { background: rgba(0,0,0,0.9); border-bottom: 1px solid #bc13fe; }
+        .navbar-brand { font-weight: 800; color: #bc13fe !important; }
+        .rounded-card {
+            background: rgba(255,255,255,0.03); border: 1px solid rgba(188, 19, 254, 0.4);
+            border-radius: 70px; padding: 30px; text-align: center; transition: 0.5s;
+        }
+        .rounded-card:hover { transform: translateY(-10px); background: rgba(188,19,254,0.1); border-color: #bc13fe; }
+        .img-wrap { border-radius: 50px; overflow: hidden; height: 280px; margin-bottom: 20px; }
+        .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .btn-preview { background: #bc13fe; color: #fff; border-radius: 40px; padding: 10px 30px; text-decoration: none; display: inline-block; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">MY PORTFOLIO</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="aboutme.html">About Me</a>
+                <a class="nav-link active" href="projects.html">Projects</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <div class="container py-5">
+        <h2 class="text-center mb-5 fw-bold">Selected Works</h2>
+        <div class="row g-5 justify-content-center">
+            <div class="col-lg-5 col-md-6">
+                <div class="rounded-card">
+                    <div class="img-wrap"><img src="we.jpg" alt="P1"></div>
+                    <h3>project1</h3>
+                    <p class="text-secondary">Premium shopping experience design.</p>
+                    <a href="https://lokamohammaad-hub.github.io/project5/" class="btn-preview">View Case Study</a>
+                </div>
+            </div>
+            <div class="col-lg-5 col-md-6">
+                <div class="rounded-card">
+                    <div class="img-wrap"><img src="we2.jpg" alt="P2"></div>
+                    <h3>project2</h3>
+                    <p class="text-secondary">Advanced analytics interface.</p>
+                    <a href="https://lokaharoon2212-cpu.github.io/malaak-mohamed/" class="btn-preview">View Case Study</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
